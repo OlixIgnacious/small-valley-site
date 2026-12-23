@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Small Valley: your Mac, as weather</title>
+<meta name="description" content="A small living landscape in the Mac menu bar that shows how your Mac is doing: wind for CPU, fog for memory, lanterns for battery and a lake for disk space.">
+<link rel="canonical" href="https://olixignacious.github.io/small-valley-site/">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Small Valley: your Mac, as weather">
+<meta property="og:description" content="A small living landscape in the Mac menu bar that shows how your Mac is doing.">
+<meta property="og:image" content="https://olixignacious.github.io/small-valley-site/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="hero"><nav class="in"><a href="./"><img src="icon.png" alt="" width="32" height="32">Small Valley</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+<div class="in"><h1>Your Mac, as weather</h1><p>A small living landscape in your menu bar shows how your Mac is doing.</p>
+<video id="film" src="preview.mp4" poster="poster.jpg" width="1280" height="720" muted loop playsinline controls aria-label="A calm lake turns windy and foggy, clouds arrive for calendar events, a storm passes, and dawn comes"></video>
+<small>Coming soon to the Mac App Store. Needs macOS 15 or later.</small></div></header>
+<main>
+<section class="in"><h2>Each thing means one thing</h2><p>Learn it once, and a glance is enough. A short spike never becomes a storm.</p>
+<dl><div><dt>Wind</dt><dd>CPU. The tree bends as your Mac works harder.</dd></div><div><dt>Fog</dt><dd>Memory pressure. It rolls in when memory runs short.</dd></div><div><dt>Haze</dt><dd>Heat. The hills shimmer when your Mac gets hot.</dd></div><div><dt>Lanterns</dt><dd>Battery. They fade as it drains.</dd></div><div><dt>The lake</dt><dd>Disk space. The water rises as the disk fills.</dd></div><div><dt>Birds</dt><dd>Network. More fly through as more data moves.</dd></div><div><dt>Sun and moon</dt><dd>Time of day, with sunrise and sunset about right for where you are.</dd></div><div><dt>Clouds</dt><dd>Your calendar, if you switch it on. Each event drifts closer as its time comes.</dd></div></dl></section>
+<section class="in"><h2>A firefly explains the rest</h2><p>Point at anything and it tells you what it means, with the real number. Left alone, it settles on whatever needs your attention.</p>
+<div class="two"><img class="shot" src="firefly.jpg" width="1200" height="750" loading="lazy" alt="The firefly beside a tree bending in the wind. The label says Windy, CPU 58%"><img class="shot" src="clouds.jpg" width="1200" height="750" loading="lazy" alt="The firefly on a cloud. The label says Design review in 15 min"></div></section>
+<section class="in"><h2>Nothing leaves your Mac</h2><p>No account, no tracking and no internet connection. Your calendar is read only if you switch it on, and event names show only while you point at them. It rests when you can’t see it, in Low Power Mode, and with Reduce Motion.</p></section>
+</main>
+<script>
+// Plays by itself only for people who have not asked for less motion.
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.getElementById('film').play().catch(() => {});
+</script>
+<footer><div class="in">Small Valley by Olix Studios. <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></div></footer>
+</body>
+</html>
