@@ -1,15 +1,14 @@
-:root{color-scheme:light dark;--page:#fff;--text:#14242c;--quiet:#4d6069;--line:#d8e2e4;--link:#0b5f97;--sky:linear-gradient(170deg,#1b679b,#6db3dc)}
-@media (prefers-color-scheme:dark){:root{--page:#0f1a1e;--text:#e9f0ee;--quiet:#a8b8ba;--line:#2a3a40;--link:#8cc8ec;--sky:linear-gradient(170deg,#0c1330,#3a4c7c)}}
-*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--text);font:17px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
-a{color:var(--link)}h1,h2,h3{line-height:1.12;letter-spacing:-.015em;text-wrap:balance;margin:0}p{margin:0}
-.in{max-width:1080px;margin:auto;padding-inline:max(20px,4vw)}
-nav{display:flex;gap:20px;align-items:center;padding-block:14px;font-size:16px}nav a{text-decoration:none;color:inherit;padding-block:8px}nav a:first-child{font-weight:700;margin-right:auto;display:flex;gap:10px;align-items:center}nav img{width:32px;height:32px}
-.hero{background:var(--sky);color:#fff;padding-bottom:56px}.hero h1{font-size:clamp(40px,7vw,72px);margin-top:36px}.hero p{font-size:21px;max-width:34ch;margin:14px 0 30px}.hero small{display:block;font-size:16px;margin-top:20px}
-video,.shot{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 18px 50px #0005}.hero a{color:#fff}
-section{padding-block:60px 0}section h2{font-size:clamp(28px,4vw,40px)}section h2+p{color:var(--quiet);margin-top:10px;max-width:60ch}
-dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 30px;margin:30px 0 0}dt{font-weight:700;font-size:19px}dd{margin:2px 0 0;color:var(--quiet)}
-.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:30px}
-footer{margin-top:64px;border-top:1px solid var(--line);padding-block:24px 40px;color:var(--quiet);font-size:15px}
-.text{max-width:720px;margin:auto;padding:36px max(20px,4vw) 0}.text h1{font-size:40px;margin-bottom:10px}.text h2{font-size:22px;margin:34px 0 6px}.text p+p{margin-top:12px}.quiet{color:var(--quiet)}
-:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:4px}
-@media(max-width:800px){dl{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){dl{grid-template-columns:minmax(0,1fr)}}
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#1d2447;color:#fff;font:17px/1.6 -apple-system,system-ui,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:url(valley.jpg) 0 60%/cover}
+a{color:#ffe08a}h1,h2{line-height:1.12;letter-spacing:-.02em;text-wrap:balance;margin:0}p{margin:0;text-wrap:pretty}
+nav,.text{background:#121a3ac7;-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);box-shadow:inset 0 0 0 1px #ffffff2e,inset 1px 1px 0 #ffffff8c,0 10px 40px #0a163059}
+nav{position:sticky;top:10px;z-index:1;display:flex;align-items:center;height:44px;margin:10px 12px 0;padding-inline:14px 6px;border-radius:22px;font-size:15px;font-weight:500}
+nav a{display:flex;align-items:center;height:44px;padding-inline:10px;color:inherit;text-decoration:none;white-space:nowrap}nav a:first-child{font-weight:700;padding-left:0}nav a:hover{text-decoration:underline}nav a[aria-current]{text-decoration:underline;text-underline-offset:5px}
+nav img{width:28px;height:28px;margin-right:8px}nav .get{height:32px;margin-left:auto;padding-inline:15px;border-radius:16px;background:#ffd55e;color:#0b1a26;font-weight:700}nav .get:hover{background:#ffe594;text-decoration:none}
+.text{max-width:760px;margin:clamp(24px,7vh,72px) auto 0;width:calc(100% - 32px);padding:clamp(26px,5vw,48px);border-radius:30px}.text h1{font-size:clamp(34px,5vw,46px);margin-bottom:10px}.text h2{font-size:21px;margin:30px 0 6px}.text p+p{margin-top:12px}.quiet{color:#ccd5ec}
+footer{padding:32px 16px 36px;text-align:center;font-size:15px;text-shadow:0 1px 6px #0b1330}footer a{color:inherit}
+:focus-visible{outline:3px solid #0b1a26;outline-offset:2px;box-shadow:0 0 0 8px #fff;border-radius:8px}
+@media(max-width:480px){body{font-size:16px}nav{padding-inline:10px 6px;font-size:14px}nav a{padding-inline:8px}nav b{display:none}nav img{margin:0}}
+@media(prefers-reduced-transparency:reduce){nav,.text{background:#121a3a}}
